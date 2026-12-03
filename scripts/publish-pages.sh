@@ -8,4 +8,4 @@ TMP="$(mktemp -d)"
 cp -R dist/. "$TMP/" && touch "$TMP/.nojekyll"
 REMOTE="$(git remote get-url origin)"
 ( cd "$TMP" && git init -q -b gh-pages && git add -A && git commit -qm "Deploy dist" && git remote add origin "$REMOTE" && git push -q -f origin gh-pages )
-echo "Published. Live in about a minute: https://rishi-creator-11.github.io/voice-agent-quality-lab/"
+echo "Published. Live in about a minute: https://rishi-swe.github.io/voice-agent-quality-lab/"

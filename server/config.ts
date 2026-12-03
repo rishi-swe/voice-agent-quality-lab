@@ -8,7 +8,7 @@ export interface Config {
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
   return {
     port: num(env.PORT, 8787),
-    corsOrigins: (env.CORS_ORIGINS ?? 'https://rishi-creator-11.github.io,http://localhost:5173,http://localhost:4173').split(',').map((s) => s.trim()).filter(Boolean),
+    corsOrigins: (env.CORS_ORIGINS ?? 'https://rishi-swe.github.io,http://localhost:5173,http://localhost:4173').split(',').map((s) => s.trim()).filter(Boolean),
     adminToken: env.ADMIN_TOKEN || undefined,
     publicChatEnabled: (env.PUBLIC_CHAT_ENABLED ?? 'true') === 'true',
     ipChatPerWindow: num(env.IP_CHAT_PER_WINDOW, 40), ipWindowMs: num(env.IP_WINDOW_MS, 10 * 60_000),

@@ -76,7 +76,7 @@ function Shell() {
       <footer className="footer">
         <div className="wrap">
           <span>Independent portfolio project. Not affiliated with, built on, or approved by Regal. Synthetic data only.</span>
-          <span><a href="https://github.com/Rishi-creator-11/voice-agent-quality-lab">Source on GitHub</a></span>
+          <span><a href="https://github.com/rishi-swe/voice-agent-quality-lab">Source on GitHub</a></span>
         </div>
       </footer>
     </>

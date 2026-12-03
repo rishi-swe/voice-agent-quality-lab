@@ -2,7 +2,7 @@
 // Without --chat it spends nothing. With --chat it sends one short message to Agent B (about $0.001) and checks that a real tool call and database state come back.
 const base = (process.argv[2] ?? '').replace(/\/$/, '');
 const withChat = process.argv.includes('--chat');
-const ORIGIN = 'https://rishi-creator-11.github.io';
+const ORIGIN = 'https://rishi-swe.github.io';
 if (!base) { console.error('usage: node scripts/verify-deploy.mjs <api-base-url> [--chat]'); process.exit(2); }
 
 const results = [];
